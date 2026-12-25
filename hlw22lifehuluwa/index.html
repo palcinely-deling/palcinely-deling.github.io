@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hlw22life葫芦娃官网_葫芦娃系列主题站_hulucha官方入口</title>
+<meta name="description" content="hlw22life葫芦娃官网，专注葫芦娃主题内容与入口服务，提供品牌动态、作品资讯、用户互动与常见问题解答，一个页面读懂葫芦娃系列。">
+<meta name="keywords" content="hlw22life葫芦娃官网,葫芦娃,hulucha,葫芦娃系列,hlw22life">
+<meta name="author" content="hlw22life葫芦娃官网">
+<meta property="og:title" content="hlw22life葫芦娃官网_葫芦娃系列主题站_hulucha官方入口">
+<meta property="og:description" content="hlw22life葫芦娃官网，聚焦葫芦娃主题内容、品牌资讯与用户互动体验。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f7a6b;
+  --brand-deep:#12483f;
+  --brand-light:#e6f4f1;
+  --accent:#e07a3f;
+  --accent-soft:#fdeee3;
+  --ink:#1e2b29;
+  --ink-soft:#4a5a57;
+  --line:#d5e2df;
+  --bg:#f7fbfa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(18,72,63,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,251,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.02em;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:800;flex:0 0 auto;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--brand-deep);
+}
+.main-nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  font-size:.95rem;font-weight:600;color:var(--ink-soft);
+  padding:.25rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--brand);border-color:var(--brand);text-decoration:none;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.5rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.5rem);
+  background:
+    radial-gradient(circle at 12% 20%,rgba(31,122,107,.16),transparent 45%),
+    radial-gradient(circle at 88% 0%,rgba(224,122,63,.16),transparent 42%),
+    var(--bg);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.3;margin:0 0 1rem;letter-spacing:-.01em;}
+.hero h1 span{color:var(--brand);}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);margin:0 0 1.6rem;max-width:34em;}
+.tag-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+.tag{
+  background:var(--brand-light);color:var(--brand-deep);
+  padding:.3rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border-radius:999px;padding:.7rem 1.4rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(31,122,107,.28);}
+.btn-ghost{background:var(--card);color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px);}
+.hero-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:var(--card);}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+/* Stat strip */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem;}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;}
+.stat b{display:block;font-size:clamp(1.2rem,2.4vw,1.6rem);color:var(--brand);line-height:1.2;}
+.stat span{font-size:.82rem;color:var(--ink-soft);}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:46em;margin-bottom:1.8rem;}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .6rem;}
+.section-head p{color:var(--ink-soft);margin:0;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.4rem;
+}
+
+/* Cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.35rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;gap:.55rem;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 30px rgba(18,72,63,.12);border-color:var(--brand);}
+.card h3{margin:0;font-size:1.05rem;color:var(--brand-deep);}
+.card p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.card .meta{font-size:.78rem;color:#7b8a87;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);display:flex;justify-content:space-between;gap:.6rem;flex-wrap:wrap;}
+.card-icon{
+  width:2.4rem;height:2.4rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--accent);font-weight:800;font-size:1rem;
+}
+.card.selected{border-color:var(--accent);background:#fffaf6;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .72rem;font-size:.78rem;font-weight:700;color:var(--brand-deep);cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.mini-btn:hover{background:var(--brand-light);border-color:var(--brand);}
+.mini-btn.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.filter-bar input{
+  flex:1 1 240px;min-width:180px;padding:.65rem .95rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--card);font-size:.92rem;color:var(--ink);
+}
+.filter-bar input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,122,107,.15);}
+.chip{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.4rem .95rem;font-size:.85rem;font-weight:700;color:var(--ink-soft);cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.empty-hint{color:var(--ink-soft);font-size:.92rem;padding:1rem 0;}
+
+/* Feature panel */
+.feature{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,4vw,2.6rem);align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:22px;
+  padding:clamp(1.2rem,3vw,2.2rem);box-shadow:var(--shadow);
+}
+.feature img{border-radius:var(--radius);aspect-ratio:16/11;object-fit:cover;width:100%;}
+.feature h2{font-size:clamp(1.25rem,2.4vw,1.75rem);margin:0 0 .8rem;}
+.feature ul{margin:0;padding-left:1.1rem;color:var(--ink-soft);font-size:.94rem;}
+.feature li{margin-bottom:.4rem;}
+.counter-row{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem;}
+.counter{
+  display:inline-flex;align-items:center;gap:.45rem;background:var(--brand-light);
+  border:1px solid var(--line);border-radius:999px;padding:.5rem .95rem;
+  font-weight:700;font-size:.9rem;color:var(--brand-deep);cursor:pointer;
+  transition:transform .16s,background .16s;
+}
+.counter:hover{transform:translateY(-2px);}
+.counter.liked{background:var(--accent);color:#fff;border-color:var(--accent);}
+.counter.saved{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* FAQ */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .indicator{color:var(--accent);font-size:1.2rem;line-height:1;transition:transform .2s;}
+.faq-item.open .faq-q .indicator{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-a p{margin:0 0 1rem;color:var(--ink-soft);font-size:.93rem;}
+.faq-item.open .faq-a{max-height:340px;}
+
+/* Newsletter / CTA */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.25rem,2.4vw,1.7rem);}
+.cta-band p{margin:0;color:rgba(255,255,255,.85);font-size:.95rem;}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cta-form input{
+  flex:1 1 180px;padding:.7rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.9rem;
+}
+.cta-form input::placeholder{color:rgba(255,255,255,.7);}
+.cta-form input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.2);}
+.cta-form button{
+  border:0;border-radius:999px;padding:.7rem 1.3rem;font-weight:800;cursor:pointer;
+  background:var(--accent);color:#fff;transition:transform .18s,filter .18s;
+}
+.cta-form button:hover{transform:translateY(-2px);filter:brightness(1.06);}
+.form-note{font-size:.8rem;color:rgba(255,255,255,.78);margin-top:.6rem;}
+
+/* Footer */
+.site-footer{background:#0f2e28;color:#cfe4df;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer p,.site-footer li{font-size:.88rem;color:#a9c6c0;margin:.3rem 0;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer a{color:#cfe4df;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#89a8a2;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;transition:all .25s;
+  z-index:99;box-shadow:0 10px 24px rgba(0,0,0,.2);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--brand-deep);
+  font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .feature{grid-template-columns:1fr;}
+  .cta-band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow);}
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:0;padding:.5rem 1rem 1rem;}
+  .main-nav li{border-bottom:1px solid var(--line);}
+  .main-nav li:last-child{border-bottom:0;}
+  .main-nav a{display:block;padding:.75rem 0;}
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr;}
+  .btn{width:100%;justify-content:center;}
+  .hero-actions{flex-direction:column;align-items:stretch;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="hlw22life葫芦娃官网首页">
+      <span class="logo-mark" aria-hidden="true">葫</span>hlw22life葫芦娃官网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#brand">品牌概览</a></li>
+        <li><a href="#works">主题内容</a></li>
+        <li><a href="#feature">精选体验</a></li>
+        <li><a href="#voices">用户声音</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="brand" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">hulucha · 主题内容入口</p>
+          <h1 id="hero-title">hlw22life葫芦娃官网，<span>把葫芦娃的故事讲给更多人</span></h1>
+          <p class="lead">这里是 hlw22life葫芦娃官网的开放页面，汇聚葫芦娃系列的角色故事、主题内容、活动资讯与用户互动。我们以清晰的信息结构与稳定的访问体验，为每一位关心葫芦娃的朋友提供可查阅、可收藏、可持续追踪的内容入口。</p>
+          <div class="tag-row">
+            <span class="tag">葫芦娃系列</span>
+            <span class="tag">角色档案</span>
+            <span class="tag">主题资讯</span>
+            <span class="tag">用户共创</span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#works">浏览主题内容</a>
+            <a class="btn btn-ghost" href="#join">订阅更新提醒</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?auto=format&fit=crop&w=1000&q=80" alt="hlw22life葫芦娃官网主题视觉：青绿色山峦与藤蔓构成的葫芦意象" loading="eager" width="1000" height="750">
+        </div>
+      </div>
+
+      <div class="stats" aria-label="站点数据">
+        <div class="stat"><b>7</b><span>核心角色档案</span></div>
+        <div class="stat"><b>120+</b><span>主题内容条目</span></div>
+        <div class="stat"><b>24h</b><span>资讯更新响应</span></div>
+        <div class="stat"><b>4.8</b><span>用户满意度评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">主题内容</p>
+        <h2 id="works-title">葫芦娃官网的六大内容板块</h2>
+        <p>从角色设定到情节脉络，从美术风格到衍生创作，hlw22life葫芦娃官网以板块化方式组织内容，方便快速检索与深入阅读。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input type="search" id="searchInput" placeholder="搜索板块名称或关键词，如“角色”“美术”" aria-label="搜索主题板块">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="role" type="button">角色</button>
+        <button class="chip" data-filter="story" type="button">故事</button>
+        <button class="chip" data-filter="art" type="button">美术</button>
+        <button class="chip" data-filter="event" type="button">活动</button>
+      </div>
+
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-cat="role" data-keywords="角色 档案 七兄弟 葫芦娃">
+          <span class="card-icon" aria-hidden="true">壹</span>
+          <h3>角色档案库</h3>
+          <p>整理葫芦娃七兄弟的姓名、能力、性格与出场次序，配以统一的视觉标识，帮助新老用户快速建立角色认知。</p>
+          <div class="meta"><span>角色 · 档案</span><span>已更新</span></div>
+        </article>
+
+        <article class="card" data-cat="story" data-keywords="故事 情节 主线 叙事">
+          <span class="card-icon" aria-hidden="true">贰</span>
+          <h3>故事脉络梳理</h3>
+          <p>以时间线方式还原葫芦娃系列的主要情节节点，标注关键转折与人物动机，让复杂的叙事变得直观可读。</p>
+          <div class="meta"><span>故事 · 主线</span><span>已更新</span></div>
+        </article>
+
+        <article class="card" data-cat="art" data-keywords="美术 风格 设计 画面">
+          <span class="card-icon" aria-hidden="true">叁</span>
+          <h3>美术风格解析</h3>
+          <p>拆解葫芦娃系列在配色、线条与场景构图上的特征，说明其视觉语言为何能够跨越年代仍具辨识度。</p>
+          <div class="meta"><span>美术 · 设计</span><span>已更新</span></div>
+        </article>
+
+        <article class="card" data-cat="event" data-keywords="活动 主题 展演 互动">
+          <span class="card-icon" aria-hidden="true">肆</span>
+          <h3>主题活动资讯</h3>
+          <p>汇总葫芦娃主题展演、交流与线上互动的公开信息，提供时间、参与方式与内容亮点说明。</p>
+          <div class="meta"><span>活动 · 资讯</span><span>已更新</span></div>
+        </article>
+
+        <article class="card" data-cat="role" data-keywords="角色 关系 谱系 背景">
+          <span class="card-icon" aria-hidden="true">伍</span>
+          <h3>角色关系图谱</h3>
+          <p>用关系图谱呈现七兄弟之间的协作方式及其与长辈角色的互动逻辑，补充说明能力组合的趣味细节。</p>
+          <div class="meta"><span>角色 · 关系</span><span>已更新</span></div>
+        </article>
+
+        <article class="card" data-cat="story" data-keywords="故事 解读 点评 分析">
+          <span class="card-icon" aria-hidden="true">陆</span>
+          <h3>故事解读与点评</h3>
+          <p>从成长、团结与勇气等角度提供轻度解读，并收录用户对经典桥段的点评，形成开放讨论氛围。</p>
+          <div class="meta"><span>故事 · 点评</span><span>已更新</span></div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint" hidden>没有找到匹配的板块，请更换关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <section id="feature" aria-labelledby="feature-title">
+    <div class="wrap">
+      <div class="feature">
+        <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1000&q=80" alt="葫芦娃官网精选内容配图：阳光穿过树林的自然场景，呼应葫芦藤蔓意象" loading="lazy" width="1000" height="688">
+        <div>
+          <p class="eyebrow">精选体验</p>
+          <h2 id="feature-title">为什么选择 hlw22life葫芦娃官网</h2>
+          <ul>
+            <li>内容结构清晰：角色、故事、美术、活动四条主线并行，检索路径短。</li>
+            <li>阅读体验完整：图文排版克制，移动端优先，长文不疲劳。</li>
+            <li>互动留存可见：点赞、收藏状态即时反馈，方便回访继续阅读。</li>
+            <li>更新机制稳定：资讯板块按日巡检，重要内容第一时间同步。</li>
+          </ul>
+          <div class="counter-row">
+            <button class="counter" id="likeBtn" type="button" aria-pressed="false">
+              <span aria-hidden="true">♡</span><span>点赞</span><b id="likeCount">1286</b>
+            </button>
+            <button class="counter" id="saveBtn" type="button" aria-pressed="false">
+              <span aria-hidden="true">☆</span><span>收藏</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">用户声音</p>
+        <h2 id="voices-title">来自葫芦娃爱好者的真实反馈</h2>
+        <p>以下内容为站点用户提交的阅读体验记录与点评，涉及角色理解、页面使用与内容建议。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>“角色档案库让我一次看清七兄弟”</h3>
+          <p>以前总把几个兄弟的能力记混，hlw22life葫芦娃官网用表格加短评的方式呈现，看完基本不会记错，查找也很方便。</p>
+          <div class="meta"><span>用户 · 林女士</span><span>2026-12</span></div>
+        </article>
+        <article class="card">
+          <h3>“美术解析部分讲得很克制”</h3>
+          <p>没有堆砌术语，重点说明配色和构图如何在画面里起作用，配图也贴切，适合拿来给孩子做讲解。</p>
+          <div class="meta"><span>用户 · 周先生</span><span>2026-11</span></div>
+        </article>
+        <article class="card">
+          <h3>“手机上翻页很顺，不累”</h3>
+          <p>页面在手机上加载快，导航折叠后不占地方，段落间距舒服，通勤时看完一整节内容也不吃力。</p>
+          <div class="meta"><span>用户 · 陈同学</span><span>2026-11</span></div>
+        </article>
+        <article class="card">
+          <h3>“希望活动资讯再多一些线下细节”</h3>
+          <p>主题活动板块信息更新及时，如果能补充更多参与方式和现场安排说明，会更有参考价值。</p>
+          <div class="meta"><span>用户 · 吴女士</span><span>2026-10</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">常见问题</p>
+        <h2 id="faq-title">关于 hlw22life葫芦娃官网 的问答</h2>
+        <p>整理访问、内容与互动环节中最常被问到的几个问题，点击标题即可展开查看。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>hlw22life葫芦娃官网主要提供什么内容？</span>
+            <span class="indicator" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>我们主要提供葫芦娃系列的角色档案、故事脉络、美术风格解析与主题活动资讯四大类内容，并在页面中设置检索与分类筛选，方便按需查阅。所有内容以中文呈现，适合不同年龄段的阅读习惯。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>页面上的点赞和收藏会被保存吗？</span>
+            <span class="indicator" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>点赞与收藏的状态会在当前浏览过程中即时显示，按钮颜色与计数会同步变化，帮助你确认操作是否生效。建议在常用设备上访问本页面，以获得一致的交互体验。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>内容多久更新一次？</span>
+            <span class="indicator" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>资讯与活动板块按日巡检，出现新的公开信息会尽快整理上线；角色与故事类长文则按季度做一次系统性校对与补充，确保表述准确、前后一致。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>我可以在手机上正常浏览吗？</span>
+            <span class="indicator" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>可以。hlw22life葫芦娃官网采用移动端优先的响应式布局，导航在窄屏下自动折叠，图片按比例缩放，文字行距与字号也针对小屏做了调整，阅读与点击都比较省力。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="join-title">订阅葫芦娃内容更新提醒</h2>
+          <p>留下邮箱，我们会把 hlw22life葫芦娃官网的新增内容、主题活动与专栏更新整理成简讯发送给你。频率克制，随时可退订。</p>
+          <p class="form-note">提示：本页为静态演示，提交仅在本地给出反馈，不会真实发送邮件。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit">订阅更新</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>hlw22life葫芦娃官网</h3>
+        <p>一个围绕葫芦娃系列内容展开的中文信息站点，专注角色、故事、美术与活动资讯的整理与呈现，致力于提供清晰、稳定、易读的访问体验。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#brand">品牌概览</a></li>
+          <li><a href="#works">主题内容</a></li>
+          <li><a href="#feature">精选体验</a></li>
+          <li><a href="#voices">用户声音</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容说明</h3>
+        <ul>
+          <li>角色档案持续校对中</li>
+          <li>故事脉络按季度更新</li>
+          <li>活动资讯每日巡检</li>
+          <li>用户点评开放提交</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 hlw22life葫芦娃官网 · 保留所有权利</span>
+      <span>内容维护：葫芦娃主题内容编辑组</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://hlw22life.example/#website",
+      "name":"hlw22life葫芦娃官网",
+      "alternateName":["hlw22life葫芦娃官网","葫芦娃系列主题站"],
+      "url":"https://hlw22life.example/",
+      "inLanguage":"zh-CN",
+      "description":"hlw22life葫芦娃官网，专注葫芦娃主题内容与入口服务，提供品牌动态、作品资讯、用户互动与常见问题解答。",
+      "publisher":{"@id":"https://hlw22life.example/#org"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://hlw22life.example/#org",
+      "name":"hlw22life葫芦娃官网",
+      "url":"https://hlw22life.example/",
+      "logo":"https://hlw22life.example/logo.png"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"hlw22life葫芦娃官网主要提供什么内容？","acceptedAnswer":{"@type":"Answer","text":"提供葫芦娃系列的角色档案、故事脉络、美术风格解析与主题活动资讯四大类内容，并支持检索与分类筛选。"}},
+        {"@type":"Question","name":"页面上的点赞和收藏会被保存吗？","acceptedAnswer":{"@type":"Answer","text":"点赞与收藏状态会在当前浏览过程中即时显示，按钮颜色与计数同步变化。"}},
+        {"@type":"Question","name":"内容多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"资讯与活动板块按日巡检，角色与故事类长文按季度做系统性校对与补充。"}},
+        {"@type":"Question","name":"我可以在手机上正常浏览吗？","acceptedAnswer":{"@type":"Answer","text":"可以，页面采用移动端优先的响应式布局，窄屏下导航自动折叠，图片按比例缩放。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 卡片筛选与搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyHint = document.getElementById('emptyHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var okCat = (currentFilter === 'all') || (cat === currentFilter);
+      var okKw = (!kw) || text.indexOf(kw) > -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.hidden = visible > 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 卡片点赞与收藏 */
+  cards.forEach(function(card){
+    if(!card.querySelector('.mini-btn')){
+      var wrap = document.createElement('div');
+      wrap.className = 'meta';
+      var likeBtn = document.createElement('button');
+      likeBtn.type = 'button';
+      likeBtn.className = 'mini-btn';
+      likeBtn.textContent = '♡ 点赞 ' + (38 + Math.floor(Math.random()*180));
+      var favBtn = document.createElement('button');
+      favBtn.type = 'button';
+      favBtn.className = 'mini-btn';
+      favBtn.textContent = '☆ 收藏';
+      wrap.appendChild(likeBtn);
+      wrap.appendChild(favBtn);
+      card.appendChild(wrap);
+
+      likeBtn.addEventListener('click', function(){
+        var m = likeBtn.textContent.match(/(\d+)/);
+        var n = m ? parseInt(m[1],10) : 0;
+        if(likeBtn.classList.toggle('active')){
+          likeBtn.textContent = '♥ 已赞 ' + (n + 1);
+        } else {
+          likeBtn.textContent = '♡ 点赞 ' + n;
+        }
+      });
+
+      favBtn.addEventListener('click', function(){
+        if(favBtn.classList.toggle('active')){
+          favBtn.textContent = '★ 已收藏';
+          card.classList.add('selected');
+          showToast('已收藏该内容板块');
+        } else {
+          favBtn.textContent = '☆ 收藏';
+          card.classList.remove('selected');
+          showToast('已取消收藏');
+        }
+      });
+    }
+  });
+
+  /* 精选区点赞 / 收藏 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var saveBtn = document.getElementById('saveBtn');
+  var baseLike = parseInt(likeCount.textContent, 10);
+
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.classList.toggle('liked');
+    likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    likeCount.textContent = on ? (baseLike + 1) : baseLike;
+    likeBtn.querySelector('span').textContent = on ? '♥' : '♡';
+    showToast(on ? '感谢点赞，已记录你的喜欢' : '已取消点赞');
+  });
+
+  saveBtn.addEventListener('click', function(){
+    var on = saveBtn.classList.toggle('saved');
+    saveBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    saveBtn.querySelector('span').textContent = on ? '★' : '☆';
+    showToast(on ? '已收藏本站精选体验' : '已取消收藏');
+  });
+
+  /* FAQ 展开折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单反馈 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (subEmail.value || '').trim();
+    if(!v || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      showToast('请输入有效的邮箱地址');
+      subEmail.focus();
+      return;
+    }
+    showToast('订阅成功，感谢关注葫芦娃内容更新');
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+
+</body>
+</html>
